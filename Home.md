@@ -2,7 +2,8 @@
 1)The fonts are consistent when I change the device orientation from portrait to landscape. Ie, they don't jump to different sizes upon rotation.<br>
 2)I can bring up the schedule when I have no cellular and/or wifi connection.<br>
 3)I've added real time notifications so when I change my hours, those changes get reflected right away in the phone notification system.<br>
-4)Schedule and alarm time changes are nor preserved when the device reboots.<br>
+4)Schedule and alarm time changes are preserved when the device reboots.<br>
+5)I can (ungracefully) logout<br>
 <p>
 <b>Where I'm going..</b><br>
 1)I need to figure out someway to have the user change the password without having to recompile the application. <br>
